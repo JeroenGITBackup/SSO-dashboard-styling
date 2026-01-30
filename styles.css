@@ -1,0 +1,119 @@
+/*
+ * Auth0 SSO Dashboard - Modern Theme
+ *
+ * Instructions:
+ * 1. Replace 'https://cdn.auth0.com/styleguide/latest/lib/logos/img/badge.svg' with the URL of your company's logo.
+ *    You can typically find your logo URL in your Auth0 tenant's branding settings.
+ * 2. Host this file at a public URL.
+ * 3. Update the 'CUSTOM_CSS' setting in your SSO Dashboard configuration to point to the hosted URL of this file.
+ */
+
+:root {
+    --primary-color: #4f46e5; /* A modern indigo */
+    --secondary-color: #ec4899; /* A vibrant pink for accents */
+    --background-color: #f8fafc; /* A very light gray for the background */
+    --text-color: #334155; /* A dark slate for text */
+    --card-background: #ffffff; /* White for cards and modals */
+    --border-color: #e2e8f0; /* A light slate for borders */
+    --header-background: #ffffff;
+    --button-text-color: #ffffff;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* Header */
+.header.navbar {
+    background-color: var(--header-background);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+
+.header .navbar-brand {
+    padding: 0;
+}
+
+/* Replace the default logo with the new Auth0 logo */
+.header .navbar-brand img {
+    display: none; /* Hide the original logo */
+}
+
+.header .navbar-brand::before {
+    content: '';
+    display: block;
+    background-image: url('https://cdn.auth0.com/styleguide/latest/lib/logos/img/badge.svg'); /* ** REPLACE THIS URL ** */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100px;
+    height: 40px;
+}
+
+
+/* Main Content Area */
+.container {
+    padding-top: 30px;
+}
+
+/* App tiles */
+.app-list .app {
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 24px;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.app-list .app:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.app-list .app .logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+}
+
+.app-list .app h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--button-text-color);
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #4338ca; /* A slightly darker indigo on hover */
+    border-color: #4338ca;
+}
+
+/* User profile dropdown */
+.user-info .dropdown-menu {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Modal styles */
+.modal-content {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+}
